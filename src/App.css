@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #b04b75;
+}
+
+.app h1 {
+  text-align: center;
+  padding: 20px;
+}
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 320px);
+  justify-content: center;   /* horizontal center */
+  align-content: center;
+  gap: 30px;
+  padding: 40px 0;
+  width: 100%;
+}
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+}
